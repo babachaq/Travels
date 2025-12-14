@@ -1,0 +1,283 @@
+/* Встановлення загальних стилів для тіла сторінки */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+    padding-bottom: 120px; /* Запас для фіксованого футера */
+}
+
+/* Стилізація секції head */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0; /* 20px зверху/знизу, 0 зліва/справа */
+}
+
+/* Вирівнювання меню та логотипу по центру, якщо вони не мають контейнера */
+.head > * {
+    margin: 0 20px; 
+}
+
+.logo img {
+    width: 50px;
+}
+
+.menu-links {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Забрати маркери */
+}
+
+.menu-item {
+    display: inline; /* Елементи в рядок */
+    margin: 0 15px; /* 0 зверху/знизу, 15px зліва/справа */
+}
+
+.menu-item-link {
+    color: #fff;
+    text-decoration: none; /* Прибрати підкреслення */
+    font-weight: bold;
+}
+
+.menu-item-link:hover {
+    color: #ff6f61; /* Зміна кольору при наведенні */
+}
+
+/* Стилізація секції hero */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    color: #fff;
+    background-image: url('img/hero-bg.jpg'); /* Потрібне ваше фонове зображення */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: -60px; /* Компенсація висоти хедера, якщо він не фіксований, або інші налаштування */
+}
+
+/* Встановлення стилів для блоку hero-info */
+.hero-info {
+    background-color: rgba(0, 0, 0, 0.5); /* Чорний напівпрозорий фон */
+    padding: 40px;
+    border-radius: 10px;
+    width: 720px;
+    max-width: 90%; /* Для адаптивності */
+}
+
+.hero-title {
+    font-size: 64px;
+    margin: 0; /* Обнулити зовнішні відступи */
+    /* font-family: 'Lora', serif; /* Якщо завантажено */
+}
+
+.hero-text {
+    font-size: 24px;
+    margin: 20px 0; /* 20px зверху/знизу, 0 зліва/справа */
+}
+
+/* Стилізація секцій intro, destinations та contact */
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px; /* 50px зверху/знизу, 20px зліва/справа */
+}
+
+.intro-title, .destinations-title, .contact-title {
+    font-size: 40px;
+    color: #333;
+    margin-top: 20px; /* Зверху 20px */
+    margin-bottom: 20px; /* Знизу 20px */
+    text-align: center;
+}
+
+/* Стилізація карток переваг */
+.card-container {
+    display: flex;
+    flex-direction: column; /* Змінено для кращої верстки, щоб було видно card-title */
+    align-items: center;
+    width: 100%;
+}
+
+.card {
+    display: flex; /* Розмістити дочірні елементи в рядок */
+    align-items: center;
+    margin: 20px 0;
+    padding: 20px;
+    width: 900px;
+    max-width: 95%;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.card-content {
+    text-align: left;
+    flex-grow: 1;
+}
+
+.card-title {
+    margin-top: 0; /* Обнулити зовнішній відступ зверху */
+    color: #ff6f61; /* Змінив колір на кораловий, як вказано в схемі (#ff6f61) */
+}
+
+.card-list {
+    padding-left: 0; /* Обнулити внутрішні відступи */
+    list-style: none; /* Забрати маркери */
+}
+
+.card-list-item {
+    margin: 10px 0; /* 10px зверху/знизу, 0 зліва/справа */
+    font-size: 20px;
+}
+
+/* Стилізація секції footer */
+.footer {
+    padding: 20px 0; /* Змінив з 100px на 20px, оскільки 100px надто багато для фіксованого футера */
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    /* Фіксований футер */
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+/* Стилізація секції destinations */
+
+.destinations-container {
+    display: flex;
+    justify-content: space-between; /* Вирівнювання з пропусками */
+    flex-wrap: wrap; /* Перенесення на новий рядок */
+    width: 100%;
+    max-width: 1000px; /* Обмеження ширини контейнера */
+}
+
+.destination {
+    margin: 15px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    width: calc(33.333% - 50px); /* 30% як ви просили, але з урахуванням відступів (100%/3 - 30px) */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.destination:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Тінь при наведенні */
+}
+
+.destination-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Стилізація секції contact (форми) */
+.form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+.form-label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; /* Важливо, щоб padding не збільшував ширину */
+}
+
+.form-textarea {
+    resize: vertical;
+}
+
+.form-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6f61; /* Кораловий */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+    background-color: #e55a50; /* Темніший кораловий при наведенні */
+}
+
+/* Медіа-запити для адаптивності */
+@media (max-width: 768px) {
+    .head {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .head > * {
+        margin: 10px 0;
+    }
+
+    .menu-item {
+        margin: 0 10px;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .card-content {
+        text-align: center;
+    }
+    
+    .card-list {
+        padding: 0;
+    }
+
+    .destination {
+        width: 100%; /* Картки напрямків на всю ширину на мобільних */
+    }
+}
